@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "288683497177",
+    "project_id": "moneymitra-bbb07",
+    "storage_bucket": "moneymitra-bbb07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:288683497177:android:795ec71d452c3b9836d0c8",
+        "android_client_info": {
+          "package_name": "com.example.moneymitra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "288683497177-l8ohvgfh4pkld5511j8jff5ulidrqkuv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.moneymitra",
+            "certificate_hash": "081d1f0cf3c354fa2fba1a093d63355094060f7e"
+          }
+        },
+        {
+          "client_id": "288683497177-9r2ij0qi76b9mivn1jjkn88cdg66q2u6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo71S0Yo2VU6PxrAe6tT6R6orCCq2iaoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "288683497177-9r2ij0qi76b9mivn1jjkn88cdg66q2u6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
